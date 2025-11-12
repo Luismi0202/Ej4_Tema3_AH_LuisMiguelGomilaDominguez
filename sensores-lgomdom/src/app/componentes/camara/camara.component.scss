@@ -1,8 +1,17 @@
-.camera-button {
+.camera-button-container {
   height: 150px;
-  border: 2px dashed #a0a0a0; // Un gris neutro para el borde
+  border: 2px dashed #a0a0a0;
   border-radius: 10px;
-  --background: #f9f9f9; // Fondo claro para el botón
+  background: #f9f9f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  
+  &:hover {
+    background: #eeeeee;
+  }
 }
 
 .placeholder-content {
@@ -10,21 +19,18 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  // Forzamos un color oscuro para el texto y el icono del botón
-  color: #000000 !important;
 }
 
-.black-icon {
+.camera-icon {
   font-size: 48px;
   margin-bottom: 8px;
-  color: #000000 !important;
-  --color: #000000 !important;
+  color: #000000;
 }
 
-.black-text {
+.camera-text {
   font-size: 16px;
-  color: #000000 !important;
-  --color: #000000 !important;
+  color: #000000;
+  font-weight: 500;
 }
 
 .photo-preview {
@@ -36,15 +42,17 @@
 }
 
 // Forzamos el color del texto de error para que sea un rojo visible
-.error-text {
-  color: #eb445a !important;
-  --color: #eb445a !important;
-  display: block;
-  width: 100%;
+.error-container {
+  margin-top: 16px;
+  padding: 12px;
+  background-color: rgba(235, 68, 90, 0.1);
+  border-radius: 8px;
+  border-left: 4px solid #eb445a;
 }
 
 .error-message {
-  color: #eb445a !important;
-  margin: 10px 0;
+  color: #eb445a;
+  margin: 0;
+  text-align: center;
   font-weight: 500;
 }
