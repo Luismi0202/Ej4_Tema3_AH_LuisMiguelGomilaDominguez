@@ -1,0 +1,47 @@
+<ion-card>
+  <ion-card-header class="component-header sensores-header">
+    <ion-card-title>📊 Sensores del Dispositivo</ion-card-title>
+  </ion-card-header>
+
+  <ion-card-content>
+    <!-- Acelerómetro -->
+    <div class="sensor-group">
+      <ion-label class="group-title">Acelerómetro</ion-label>
+      <ion-item lines="none">
+        <ion-label>Eje X:</ion-label>
+        <ion-note slot="end">{{ acelerometro.x.toFixed(4) }}</ion-note>
+      </ion-item>
+      <ion-item lines="none">
+        <ion-label>Eje Y:</ion-label>
+        <ion-note slot="end">{{ acelerometro.y.toFixed(4) }}</ion-note>
+      </ion-item>
+      <ion-item lines="none">
+        <ion-label>Eje Z:</ion-label>
+        <ion-note slot="end">{{ acelerometro.z.toFixed(4) }}</ion-note>
+      </ion-item>
+    </div>
+
+    <!-- Sensor de Humedad -->
+    <div class="sensor-group">
+      <ion-label class="group-title">Humedad Relativa</ion-label>
+      <ion-item lines="none" *ngIf="humedad.value > 0; else noHumedad">
+        <ion-label>Valor:</ion-label>
+        <ion-note slot="end">{{ humedad.value.toFixed(2) }} %</ion-note>
+      </ion-item>
+      <ng-template #noHumedad>
+        <ion-item lines="none">
+          <ion-note color="warning">Sensor no disponible</ion-note>
+        </ion-item>
+      </ng-template>
+    </div>
+
+    <!-- Sensor de Luminosidad -->
+    <div class="sensor-group">
+      <ion-label class="group-title">Luminosidad</ion-label>
+      <ion-item lines="none">
+        <ion-label>Valor:</ion-label>
+        <ion-note slot="end">{{ luz.value.toFixed(2) }} lx</ion-note>
+      </ion-item>
+    </div>
+  </ion-card-content>
+</ion-card>

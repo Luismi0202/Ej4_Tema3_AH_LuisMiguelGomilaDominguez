@@ -1,0 +1,27 @@
+<ion-card class="sensor-card">
+  <ion-card-header>
+    <ion-card-title>
+      <ion-icon name="location-outline" class="card-icon"></ion-icon>
+      GPS
+    </ion-card-title>
+  </ion-card-header>
+  <ion-card-content>
+    <div *ngIf="latitud !== null && longitud !== null; else noGps">
+      <ion-item lines="none">
+        <ion-label>Latitud:</ion-label>
+        <ion-note slot="end">{{ latitud.toFixed(6) }}</ion-note>
+      </ion-item>
+      <ion-item lines="none">
+        <ion-label>Longitud:</ion-label>
+        <ion-note slot="end">{{ longitud.toFixed(6) }}</ion-note>
+      </ion-item>
+    </div>
+    <ng-template #noGps>
+      <ion-item lines="none">
+        <ion-label>Obteniendo ubicación...</ion-label>
+        <ion-spinner name="crescent" slot="end"></ion-spinner>
+      </ion-item>
+    </ng-template>
+    <ion-note color="danger" *ngIf="errorGps">{{ errorGps }}</ion-note>
+  </ion-card-content>
+</ion-card>

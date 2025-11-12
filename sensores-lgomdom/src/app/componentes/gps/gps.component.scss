@@ -1,0 +1,22 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+ion-card {
+  margin: 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.component-header {
+  color: white;
+  font-weight: bold;
+}
+
+.gps-header {
+  background: linear-gradient(45deg, #667eea, #764ba2);
+}
+
+ion-item {
+  --background: transparent;
+}

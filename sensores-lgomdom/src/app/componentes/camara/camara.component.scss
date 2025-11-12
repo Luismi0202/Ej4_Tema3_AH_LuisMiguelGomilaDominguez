@@ -1,0 +1,50 @@
+.camera-button {
+  height: 150px;
+  border: 2px dashed #a0a0a0; // Un gris neutro para el borde
+  border-radius: 10px;
+  --background: #f9f9f9; // Fondo claro para el botón
+}
+
+.placeholder-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  // Forzamos un color oscuro para el texto y el icono del botón
+  color: #000000 !important;
+}
+
+.black-icon {
+  font-size: 48px;
+  margin-bottom: 8px;
+  color: #000000 !important;
+  --color: #000000 !important;
+}
+
+.black-text {
+  font-size: 16px;
+  color: #000000 !important;
+  --color: #000000 !important;
+}
+
+.photo-preview {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  cursor: pointer;
+}
+
+// Forzamos el color del texto de error para que sea un rojo visible
+.error-text {
+  color: #eb445a !important;
+  --color: #eb445a !important;
+  display: block;
+  width: 100%;
+}
+
+.error-message {
+  color: #eb445a !important;
+  margin: 10px 0;
+  font-weight: 500;
+}

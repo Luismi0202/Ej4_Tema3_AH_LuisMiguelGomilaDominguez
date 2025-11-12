@@ -1,0 +1,31 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-title>
+      Panel de Sensores
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Panel de Sensores</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <!-- Contenedor principal con espaciado -->
+  <div class="container">
+    <app-gps></app-gps>
+    <app-sensores (luzBaja)="manejarLuzBaja($event)"></app-sensores>
+    <app-camara></app-camara>
+  </div>
+
+  <!-- Overlay Eureka -->
+  <div class="eureka-overlay" *ngIf="mostrarEureka">
+    <div class="eureka-content">
+      <img src="assets/icon/favicon.png" alt="Eureka" class="eureka-icon">
+      <div class="eureka-text">¡Eureka!</div>
+    </div>
+  </div>
+
+</ion-content>

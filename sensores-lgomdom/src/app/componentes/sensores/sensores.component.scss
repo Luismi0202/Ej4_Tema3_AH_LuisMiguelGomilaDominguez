@@ -1,0 +1,36 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+ion-card {
+  margin: 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.component-header {
+  color: white;
+  font-weight: bold;
+}
+
+.sensores-header {
+  background: linear-gradient(45deg, #f093fb, #f5576c);
+}
+
+.sensor-group {
+  margin-bottom: 16px; // Espacio entre grupos de sensores
+}
+
+.group-title {
+  font-weight: bold;
+  font-size: 1.1em;
+  padding-left: 16px;
+  padding-bottom: 8px;
+  display: block;
+  color: #555;
+}
+
+ion-item {
+  --background: transparent;
+  --padding-start: 16px;
+}

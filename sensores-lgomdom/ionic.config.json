@@ -1,0 +1,7 @@
+{
+  "name": "sensores-lgomdom",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
